@@ -1,0 +1,1 @@
+This is a repository for my personal programming practice on some of the fundamental concepts in Natural Langauge Processing, predominantly in large language models. The repository will be regularly updated as my learning of this field progress.
